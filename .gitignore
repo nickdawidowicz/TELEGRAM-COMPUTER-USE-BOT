@@ -1,0 +1,4 @@
+.env
+.venv/
+__pycache__/
+esp32/wifi_config.py
